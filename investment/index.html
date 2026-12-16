@@ -67,10 +67,10 @@ section{padding:clamp(72px,9vw,130px) 0}
 .more{display:flex;justify-content:flex-start;padding-top:34px;border-top:1px solid var(--line)}
 
 /* a tu medida */
-.arma{background:var(--white)}
+.arma{background:var(--blush)}
 .arma > .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);row-gap:32px;align-items:start}
 .arma .side{grid-column:1/5;position:sticky;top:90px}
-.arma .k{margin:0 0 10px;font-size:22px;color:var(--rose)}
+.arma .k{margin:0 0 10px;font-size:22px;color:var(--ink)}
 .arma h2{margin:0 0 22px;font-size:clamp(40px,4.4vw,68px);line-height:.92;max-width:12ch}
 .arma .side p{margin:0 0 14px;max-width:38ch}
 .arma form{grid-column:6/13;display:flex;flex-direction:column;gap:30px}
@@ -82,7 +82,7 @@ section{padding:clamp(72px,9vw,130px) 0}
 .chip{position:relative;display:inline-flex;font-size:15px;gap:0}
 .chip input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;margin:0;padding:0;border:0}
 .chip span{display:inline-block;padding:10px 16px;border:1px solid var(--ink);cursor:pointer;line-height:1.2;transition:background .15s,color .15s}
-.chip span:hover{background:var(--blush)}
+.chip span:hover{background:rgba(255,255,255,.6)}
 .chip input:checked + span{background:var(--ink);color:var(--paper)}
 .chip input:focus-visible + span{outline:2px solid var(--ink);outline-offset:3px}
 .arma .fields{display:grid;grid-template-columns:1fr 1fr;gap:26px var(--gap)}
@@ -169,7 +169,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 <body>
 <header class="bar tex"><div class="wrap">
 <a href="/" aria-label="Volver al inicio"><img src="../assets/85394c5534aa.png" alt="Camila Escandar Studio"></a>
-<nav aria-label="Secciones"><a href="#valores">Valores</a><a href="#a-tu-medida">A tu medida</a><a href="#plan">Plan mensual</a><a href="#jornada">Jornadas</a><a class="cta" href="#contacto">Cotizar</a></nav>
+<nav aria-label="Secciones"><a href="#valores">Valores</a><a href="#plan">Plan mensual</a><a href="#a-tu-medida">A tu medida</a><a class="cta" href="#contacto">Cotizar</a></nav>
 </div></header>
 
 <main>
@@ -191,6 +191,16 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 <div class="more"><a class="b" href="/#trabajo">Ver portafolio</a></div>
 </div></section>
 
+
+<section class="plan dark tex" id="plan"><div class="wrap">
+<p class="k it">la opción que recomiendo</p>
+<h2 class="serif">Plan mensual, 6 reels</h2>
+<p class="price"><span class="serif">$480.000</span><span class="iva">IVA incluido · $80.000 por reel</span></p>
+<p class="why">Contenido constante, una estética coherente mes a mes y el mejor valor por pieza.</p>
+<ul><li>Ideas para 6 reels en conjunto</li><li>Grabación con celular y/o cámara profesional</li><li>6 reels verticales con portada</li><li>Fotos editadas + 2 carruseles</li><li>2 rondas de cambios por contenido</li></ul>
+<p class="ref">Valor referencial. El plan se ajusta a las necesidades de cada marca.</p>
+</div></section>
+
 <section class="arma tex" id="a-tu-medida"><div class="wrap">
 <div class="side">
 <p class="k it">paquetes personalizados</p>
@@ -210,7 +220,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 <fieldset><legend>¿Quieres fotos?<small>Por tiempo de sesión o por cantidad de fotos</small></legend><div class="chips">
 <label class="chip"><input type="radio" name="fotos" value="No"><span>No</span></label>
 <p class="grp">Por tiempo</p>
-<label class="chip"><input type="radio" name="fotos" value="1 hora"><span>1 hora</span></label>
+<label class="chip"><input type="radio" name="fotos" value="1 hora (fotos ilimitadas)"><span>1 hora · fotos ilimitadas</span></label>
 <label class="chip"><input type="radio" name="fotos" value="2 horas (fotos ilimitadas)"><span>2 horas · fotos ilimitadas</span></label>
 <p class="grp">Por cantidad</p>
 <label class="chip"><input type="radio" name="fotos" value="20 fotos"><span>20 fotos</span></label>
@@ -232,15 +242,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 </form>
 </div></section>
 
-<section class="plan dark tex" id="plan"><div class="wrap">
-<p class="k it">la opción que recomiendo</p>
-<h2 class="serif">Plan mensual, 6 reels</h2>
-<p class="price"><span class="serif">$480.000</span><span class="iva">IVA incluido · $80.000 por reel</span></p>
-<p class="why">Contenido constante, una estética coherente mes a mes y el mejor valor por pieza.</p>
-<ul><li>Ideas para 6 reels en conjunto</li><li>Grabación con celular y/o cámara profesional</li><li>6 reels verticales con portada</li><li>Fotos editadas + 2 carruseles</li><li>2 rondas de cambios por contenido</li></ul>
-<p class="ref">Valor referencial. El plan se ajusta a las necesidades de cada marca.</p>
-</div></section>
-
+<!-- BORRADOR (oculto): Varios contenidos en una jornada
 <div class="duo one">
 <div class="jor tex" id="jornada">
 <p class="k it">más contenido, mejor valor</p>
@@ -249,6 +251,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 <p>Lo mismo con los planes mensuales: mientras más contenidos, más conveniente.</p>
 <div class="acts"><a class="b solid" href="https://wa.me/56974323120">Cotizar por WhatsApp</a><a class="b" href="mailto:camilaescandarstudio@gmail.com?subject=Cotizaci%C3%B3n%20jornada">Cotizar por email</a></div>
 </div>
+-->
 </div>
 
 <section class="cond tex"><div class="wrap">
