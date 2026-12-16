@@ -88,7 +88,6 @@ section{padding:clamp(72px,9vw,130px) 0}
 .arma .fields{display:grid;grid-template-columns:1fr 1fr;gap:26px var(--gap)}
 .arma .send{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .arma .send p{flex-basis:100%;margin:4px 0 0;font-size:13px;color:var(--mute)}
-.duo.one{grid-template-columns:1fr}
 
 /* plan */
 .plan{background:var(--ink);color:var(--paper)}
@@ -169,7 +168,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 <body>
 <header class="bar tex"><div class="wrap">
 <a href="/" aria-label="Volver al inicio"><img src="../assets/85394c5534aa.png" alt="Camila Escandar Studio"></a>
-<nav aria-label="Secciones"><a href="#valores">Valores</a><a href="#plan">Plan mensual</a><a href="#a-tu-medida">A tu medida</a><a class="cta" href="#contacto">Cotizar</a></nav>
+<nav aria-label="Secciones"><a href="#valores">Valores</a><a href="#plan">Plan mensual</a><a href="#jornada">Jornadas</a><a href="#a-tu-medida">A tu medida</a><a class="cta" href="#contacto">Cotizar</a></nav>
 </div></header>
 
 <main>
@@ -191,7 +190,6 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 <div class="more"><a class="b" href="/#trabajo">Ver portafolio</a></div>
 </div></section>
 
-
 <section class="plan dark tex" id="plan"><div class="wrap">
 <p class="k it">la opción que recomiendo</p>
 <h2 class="serif">Plan mensual, 6 reels</h2>
@@ -201,7 +199,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 <p class="ref">Valor referencial. El plan se ajusta a las necesidades de cada marca.</p>
 </div></section>
 
-<section class="arma tex" id="a-tu-medida"><div class="wrap">
+<!-- BORRADOR (oculto): formulario paquetes personalizados
+<section class="arma tex" id="arma-medida"><div class="wrap">
 <div class="side">
 <p class="k it">paquetes personalizados</p>
 <h2 class="serif">¿Buscas algo a tu medida?</h2>
@@ -241,9 +240,9 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 <div class="send"><a class="b solid" id="arma-wa" href="https://wa.me/56974323120">Enviar por WhatsApp</a><a class="b" id="arma-mail" href="mailto:camilaescandarstudio@gmail.com">Enviar por email</a><p>Se abrirá tu WhatsApp o tu correo con el mensaje listo para enviar.</p></div>
 </form>
 </div></section>
+-->
 
-<!-- BORRADOR (oculto): Varios contenidos en una jornada
-<div class="duo one">
+<div class="duo">
 <div class="jor tex" id="jornada">
 <p class="k it">más contenido, mejor valor</p>
 <h2 class="serif">Varios contenidos en una jornada</h2>
@@ -251,7 +250,13 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 <p>Lo mismo con los planes mensuales: mientras más contenidos, más conveniente.</p>
 <div class="acts"><a class="b solid" href="https://wa.me/56974323120">Cotizar por WhatsApp</a><a class="b" href="mailto:camilaescandarstudio@gmail.com?subject=Cotizaci%C3%B3n%20jornada">Cotizar por email</a></div>
 </div>
--->
+<div class="med tex" id="a-tu-medida">
+<p class="k it">paquetes personalizados</p>
+<h2 class="serif">¿Buscas algo a tu medida?</h2>
+<p>Podemos adaptar la cantidad de contenidos, el tipo de cobertura y la frecuencia de las sesiones según tus objetivos. Cuéntame qué necesitas y armamos una propuesta personalizada.</p>
+<p>Por ejemplo, si necesitas contenido orgánico grabado con celular, fotos + reels, lanzamientos, eventos de marca o contenido con estrategia.</p>
+<div class="acts"><a class="b solid" href="https://wa.me/56974323120">Pide tu propuesta</a><a class="b" href="mailto:camilaescandarstudio@gmail.com?subject=Propuesta%20personalizada">Escribir por email</a></div>
+</div>
 </div>
 
 <section class="cond tex"><div class="wrap">
@@ -300,7 +305,7 @@ var L=["Hola Camila, quiero un paquete personalizado."];[["reels","Reels"],["fot
 var t=L.join("\n");var s="Paquete personalizado"+(g("marca")?" · "+g("marca"):"");
 document.getElementById("arma-wa").href="https://wa.me/56974323120?text="+encodeURIComponent(t);
 document.getElementById("arma-mail").href="mailto:camilaescandarstudio@gmail.com?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(t);}
-a.addEventListener("input",upa);a.addEventListener("change",upa);upa();
+if(a){a.addEventListener("input",upa);a.addEventListener("change",upa);upa();}
 });
 </script>
 </body>
